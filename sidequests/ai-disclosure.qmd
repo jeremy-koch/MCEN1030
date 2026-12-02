@@ -143,7 +143,7 @@ If you are paying attention, these are everywhere now... I could tell the beer d
 - Comparisons that change the units of measurement (for impact, I guess): "A loud error is five minutes of debugging, a quiet one is a weekend."
 - It over-uses phrases that are rarely said by humans, at least humans I've talked to. "That is the lesson, in miniature." "The load-bearing idea."
 
-So... I basically wrote the text from scratch after all. The "voice" `CLAUDE.md` was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway I believe in this tip:
+So... the "voice" `CLAUDE.md` was not that helpful, and might have actually slowed me down. Pretty much every sentence needed to be revised or torn-down and rebuilt. Maybe more iteration with this would have helped, but anyway I believe in this tip:
 
 
 ::: {.callout-tip}
