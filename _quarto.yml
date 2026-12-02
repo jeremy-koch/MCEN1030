@@ -125,6 +125,7 @@ website:
         contents:
           - sidequests/github.qmd
           - sidequests/local-llms.qmd
+          - sidequests/ai-disclosure.qmd
       # - section: "Homework"
       #   contents:
       #     - homework/index.qmd
