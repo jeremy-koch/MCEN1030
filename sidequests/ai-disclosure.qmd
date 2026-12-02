@@ -35,9 +35,9 @@ Agents and loops are probably going to be more important for your day-to-day tha
 
 ## Brainstorming
 
-In summer 2026 I started brainstorming for this course. I had taught it twice before, in Fall 2024 and Fall 2025. By 2025, AI use was common, despite being prohibited, and I was worried about being adversarial with students. I also had started using LLMs myself to help with coding and it was amazing — it was abundantly clear that "traditional coding" was in the past.
+In summer 2026 I started brainstorming for this course. I had taught it twice before, in Fall 2024 and Fall 2025. By 2025, AI use was common, despite my syllabus prohibiting its use. I didn't want to be adversarial with students. I also had started using LLMs myself to help with coding and it was amazing — it was abundantly clear that "traditional coding" was in the past.
 
-I dumped my course notes into a new Claude project (not Claude Code yet) and my first prompt began with
+I dumped my old course notes into a new Claude project (not Claude Code yet) and my first prompt began with
 
 > Let's say I am willing to start completely from scratch and invent an entirely new type of intro to programming course, potentially completely unlike the traditional intro to programming course. What should that look like?
 
@@ -46,18 +46,16 @@ There was more to it, but that was the gist. After a series of messages, Claude 
 
 ::: {.callout-tip}
 
-When it comes to brainstorming, don't just accept that LLMs have the best ideas. AI does not know all the context you do — the types of people involved and the challenges they face, the atmosphere of your workplace, the willingness of your boss to go over budget/the benefits of going under budget. Use them to help you generate a big collection of options and explore the details, but then make the call yourself.
+When it comes to brainstorming, don't just accept that LLMs have the best ideas. AI does not know all the context you do — the types of people involved and the challenges they face, the atmosphere of your workplace, the willingness of your boss to go over budget/the benefits of going under budget. Use an LLM to help you generate a big collection of options and explore the details, if you want, but then make the call yourself.
 
-LLMs tend to want to make you happy, too — don't think that a positive response to your prompt guarantees that your idea was brilliant!
+LLMs tend to want to make you happy, too — don't think that a positive response to your idea guarantees that it was brilliant!
 
 :::
 
 
 ## Website development
 
-I also wanted to build an interactive website that (hopefully) students would read and engage with. For this computing class, I wanted students to be able to explore.
-
-Building a website from scratch is something I am not familiar with, but I had explored online enough to find some teaching-focused examples that I really respected. A lot of them used [Quarto](https://quarto.org), and I decided to do the same.
+I also wanted to build an interactive website that (hopefully) students would enjoy engaging with. Building a website from scratch is not something I had experience with, but I had explored online enough to find some teaching-focused examples that I really respected. A lot of them used [Quarto](https://quarto.org), and I decided to do the same.
 
 Claude Code helped me get the core structure assembled and helped me troubleshoot launching it on GitHub.
 
@@ -70,9 +68,9 @@ Probably the biggest attraction: Quarto cooperates with [Pyodide](https://pyodid
 
 Universities are slowly moving in the direction of increased digital accessibility. By that we mean digital information should be **available to everyone** including those with vision impairments, neurodivergence, or other access needs.
 
-The standard way instructors disseminate information to students is via the PDF. This file type *looks like* paper, and prints to paper well... but it is kind of weird that we cling to that as a digital medium. That is one reason to consider alternatives. But further, PDFs are behind HTML (websites) in the realm of accessibility, particularly when math equations are involved. A screen reader may work perfectly on a website, reading headers, subheaders, and complex engineering equations, but will be clumsy/confusing when the same information is included in a PDF.
+The standard way instructors disseminate information to students is via the PDF. This file type *looks like* paper, and prints to paper well... but it is kind of weird that we cling to that as the standard digital format. That is one reason to consider alternatives. But further, PDFs are behind HTML (websites) in the realm of accessibility, particularly when math equations are involved. A screen reader may work perfectly on a website, reading headers, subheaders, and complex engineering equations, but will be clumsy/confusing when the same information is included in a PDF.
 
-This is another reason I wanted to migrate my lessons online: for accessibility. In this computing class, it would have made sense regardless (because of the coding environments), but I am making similar shifts in my other classes as well.
+This is another reason I wanted to migrate my lessons online: for accessibility. In this computing class, it would have made sense regardless (because of the coding environments), but I am making a similar shift away from PDF and to HTML in my other classes as well.
 
 <!-- ::: {.column-margin}
 Conspiracy theorists will claim that this push is coming from AI companies: if all content can be read by screen-readers, it can be read by AI and used for training. I'd say: if the AI can't figure a topic out from digesting thousands of textbooks, it probably isn't going to figure it out from my notes!
@@ -81,22 +79,20 @@ Conspiracy theorists will claim that this push is coming from AI companies: if a
 
 ::: {.callout-tip}
 
-For me, the biggest benefit of AI has been that I can be more ambitious with my work. I could have taught the class the same as in previous semesters — a slow lecture format where students sat still and listened. But, with AI, I was able to get this website going.
-
-In my other courses I've made demos, built apps, and come up with fun(?) new projects.
+For me, the biggest benefit of AI has been that I can be more ambitious with my work. I could have taught the class the same as in previous semesters — a slow lecture format where students sat still and listened. But, with AI, I was able to get this website going, with interactive coding environments. In other classes I've made online demos, built apps, and come up with fun(?) new projects.
 
 :::
 
 
 ## `CLAUDE.md` files, and Claude mimicking my voice
 
-I uploaded all my previous course notes to the project and asked Claude to convert these to Markdown format to serve as the baseline for the website. The course notes did not have much narration — they were mostly bare-bones slides with coding examples and arrows because we talked through these notes during class. (Hopefully the students wrote down the things we talked about!)
+I uploaded all my previous course notes to the project and asked Claude to convert these to Markdown format to serve as the baseline for the website. The course notes did not have much narration — they were mostly bare-bones slides with coding examples that we talked through during class. (Hopefully the students wrote down the things we talked about!)
 
-I wanted to try something: the webpage would be largely built off these notes, but maybe I could get AI to draft the narration in my "voice"/writing style. I would need to tweak the AI's writing, for sure, but maybe could reduce the amount of "from scratch" writing I would have to do?
+I wanted to try something: the webpage would be largely built off these notes, but maybe I could get AI to draft the narration in my "voice"/writing style. I would need to tweak the AI's writing, for sure, but maybe AI could reduce the amount of "from scratch" writing I would have to do?
 
 ### Using Claude to analyze my writing style
 
-I created a separate Claude Project called "Voice" and gave it a few pieces of my engineering writing: two homework solutions from my undergraduate heat transfer course, a reading summarizing how to approach pipe flow problems from my undergraduate fluid mechanics course, and readings on deriving the Navier-Stokes Equations and on separation of variables from my graduate fluid mechanics course... 31 pages of "technical" writing, though not in a traditional technical voice. I asked Claude to produce a `CLAUDE.md` file based on my writing.
+I created a separate Claude Project called "Voice" and gave it a few pieces of my engineering writing: two homework solutions from my undergraduate heat transfer course, a reading summarizing how to approach pipe flow problems from my undergraduate fluid mechanics course, and readings on deriving the Navier-Stokes Equations and on separation of variables from my graduate fluid mechanics course... 31 pages of "technical" writing. I asked Claude to produce a `CLAUDE.md` file based on my writing.
 
 ::: {.column-margin}
 My homework solutions tend to include detailed narration: "You might recall from homework 2 problem 3 that $h$ for flow through a pipe is pretty big, while $h$ for quiescent air outside the pipe is pretty small. That is: the convection outside the pipe could use some help, and so placing fins there would be a good idea."
@@ -106,7 +102,7 @@ My homework solutions tend to include detailed narration: "You might recall from
 
 A `CLAUDE.md` file within your Claude Code directory is read along with every prompt. It is like the baseline set of instructions, important enough to remind Claude over and over again. It doesn't have to be about writing style, it could mention things like the programming language that is going to be used, the target audience for writing (experts in the field, the public, etc.), rules about what not to push to a GitHub repository, color schemes/branding, etc.
 
-I added the "voice" `CLAUDE.md` file to my foundational Claude Code directory, meaning it is automatically added to the prompts on all my projects. I also had a `CLAUDE.md` in the actual project folder, for project-specific instructions. You can have neither of these files, or either, or both.
+I added the "voice" `CLAUDE.md` file to my foundational Claude Code directory, meaning it is automatically added to the prompts on all my projects. I also had a `CLAUDE.md` in the actual project folder, for project-specific instructions. You can have neither of these files, or one of them, or both.
 
 Even though my results for this "voice" application were not great, as you'll read next, including `CLAUDE.md` files seems like a good idea.
 
@@ -117,7 +113,7 @@ Even though my results for this "voice" application were not great, as you'll re
 The file did an accurate analysis, I think! Some highlights regarding "my voice", taken from Claude's analysis:
 
 ::: {.column-margin}
-"I" here is Claude writing instructions as if I was writing the instructions. It's a little unnerving.
+"I" here is Claude writing instructions to itself as if I was writing the instructions. It's a little unnerving.
 :::
 
 
@@ -137,7 +133,7 @@ I agree with all of these things... it is a really good assessment of how I writ
 
 ### In practice, it was not so great at generating text in my voice
 
-Unfortunately, any time Claude drafted text for me, it was still littered with "Claudisms", and in general it did not do a great job following the rules it generated... maybe in isolated examples, but taken as a whole it did not sound like me. A few annoying things that it drafted for me:
+Unfortunately, any time Claude drafted text for me, it was still littered with "Claudisms", and in general it did not do a great job following the rules it generated... maybe in isolated examples, but taken as a whole it did not sound like me. A few annoying things that it drafted:
 
 ::: {.column-margin}
 If you are paying attention, these are everywhere now... I could tell the beer descriptions at a brewery were written by Claude!
@@ -147,14 +143,14 @@ If you are paying attention, these are everywhere now... I could tell the beer d
 - Comparisons that change the units of measurement (for impact, I guess): "A loud error is five minutes of debugging, a quiet one is a weekend."
 - It over-uses phrases that are rarely said by humans, at least humans I've talked to. "That is the lesson, in miniature." "The load-bearing idea."
 
-So... I basically wrote the text from scratch after all. The "voice" `CLAUDE.md` was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway...
+So... I basically wrote the text from scratch after all. The "voice" `CLAUDE.md` was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway I believe in this tip:
 
 
 ::: {.callout-tip}
 
-Writing is one of the best ways to think about a topic: putting together the logic, trying to teach your audience, and doing it in a way that is a reflection of yourself. I'm kind of glad this experiment failed!
+Writing is one of the best ways to think about a topic: putting together the logic, considering how to convince your audience, and doing it in a way that is a reflection of yourself. I'm kind of glad this experiment failed!
 
-AI-generated text is everywhere these days, and people are noticing. Authentic human writing, even if a bit imperfect, is a sign that the writer actually knows the problem.
+AI-generated text is everywhere these days, and people notice. Authentic human writing, even if a bit imperfect, is a sign that the writer actually knows the problem.
 
 :::
 
@@ -163,7 +159,7 @@ AI-generated text is everywhere these days, and people are noticing. Authentic h
 
 ## Another lesson learned about `CLAUDE.md`
 
-I mentioned I had another project-specific `CLAUDE.md` file that was instructions based on my vision for the course. A few lines, copy and pasted over:
+I mentioned above that I had another website-specific `CLAUDE.md` file that included instructions for my vision for the course. A few lines from that file:
 
 - The headline goal is to show first-years **what engineers actually do with computation, and why it's awesome.** Code production is a solved problem, so we teach **code literacy over code fluency**: enough to read, direct, and verify computation, plus the habit that a number isn't an answer until someone has reasoned about it.
 - **Math ceiling is algebra.** Plus two extensions: discrete time-stepping (`position += velocity*dt`) and area-as-a-sum-of-rectangles. No calculus is required — most students have it or are co-enrolled, but the core path can't assume it. Calculus is optional enrichment only.
@@ -173,13 +169,13 @@ But there was one line in there that ended up being an annoyance all semester. I
 
 - **Phone experiment** — phyphox, "Acceleration (with g)", drop the phone (onto a pillow — say this every time). Pendulum-swing is the backup phenomenon.
 
-Claude was obsessed with dropping your phones. When I was chatting with Claude Code about coding examples, I got so many responses like "students will get more exposure to this in the phone drop experiment", "we should wait until after the phone drop test, so the processing will be more meaningful", and "we haven't done the phone drop yet". We indeed ended up doing something with our phones, finally, but even after that activity Claude was trying to bring back dropping phones!
+Claude was obsessed with dropping your phones. When I was chatting with Claude Code about coding examples, I got so many responses like "students will get more exposure to this in the phone drop experiment", "we should wait until after the phone drop test, so the processing will be more meaningful", and "we haven't done the phone drop yet". We indeed ended up doing something with our phones, finally, but even after that activity Claude was still trying to get us to drop phones!
 
-This was despite me repeatedly rejecting the idea in chats. I should have removed that line from `CLAUDE.md`... it was easy enough to discard, but I had to tell Claude to discard it a dozen times! (My repeated instructions to ditch the idea were not permanent. `CLAUDE.md` is permanent.)
+This was despite me repeatedly rejecting the idea in chats. I should have removed that line from `CLAUDE.md`... it was easy enough to discard when it came up in chats, but I had to tell Claude to discard it a dozen times! (My repeated instructions to ditch the idea were not permanent. `CLAUDE.md` is permanent... at least until you edit it.)
 
 
 ::: {.callout-note}
-`CLAUDE.md` is being read with every prompt. If a project changes scope, it is worth changing `CLAUDE.md`. Otherwise you will keep polluting the LLM with outdated instructions.
+`CLAUDE.md` is read with every prompt. If a project changes scope, it is worth changing `CLAUDE.md`, otherwise you will keep polluting the LLM with outdated instructions.
 
 :::
 
@@ -189,26 +185,26 @@ This was despite me repeatedly rejecting the idea in chats. I should have remove
 
 
 
-Proofreading was probably my biggest application, in terms of how often I used it (at least once per published page). 
+Proofreading was probably my biggest application, in terms of how often I used it (at least once per published page). Before AI, I would pore through my writing several times to proofread. I also don't use traditional word processors — I write almost exclusively in LaTeX and Markdown within VS Code, and these don't put red and green squiggly lines under spelling and grammar mistakes. So... proofreading took me a while.
 
 ::: {.column-margin}
 I asked Claude Code to count for me... there are about 76,000 words published on this website (more once this page gets published) and 1900 lines of code.
 :::
 
-Before AI, I would pore through my writing several times to proofread. I also don't use traditional word processors — I write almost exclusively in LaTeX and Markdown within VS Code, and these don't put red and green squiggly lines under spelling and grammar mistakes. So... proofreading took me a while.
+
 
 ::: {.column-margin}
 Word is terrible with math equations and has user-unfriendly practices like pasting formatting along with text. I also have had too many errors after I clicked save that made me lose my work. LaTeX is so much more fun.
 :::
 
-Then I got Claude Code. As mentioned above: my motivation was to build an interactive website. But my most common prompt is some variation of "OK, proofread this for me please." (I am polite to Claude!) It has taken away a lot of the stress of publishing, knowing I have the backstop to catch the little things. 
+Then I got Claude Code. My main reason was to build interactive websites, but very quickly my most common prompt became some variation of "OK, proofread this for me please." (I am polite to Claude!) It has taken away a lot of the stress of publishing, knowing I have the backstop to catch the little things. 
 
 
 
 
 ::: {.callout-tip}
 
-I have heard it said that you should let AI do things you never want to do again. It is a double-edged sword: if you let AI do the thing, you will lose skill at the thing. I am very OK with turning my proofreading duties over to AI. I still read through to get a feel for how it sounds, but I am not so concerned about putting an "a" where an "e" should be.
+I have heard it said that you should let AI do things you never want to do again. It is a double-edged sword: if you let AI do the thing, you will lose skill at the thing. I am very OK with turning my proofreading duties over to AI. I still read through to get a feel for how it sounds, but I am not so worried about whether it is "separate" or "seperate". (I'm pretty sure it's the first one.)
 
 Don't take this to mean "I don't want to do my homework, so I'll let AI do it." If that is your feeling, just change your major! No judgment from me: I want you to be happy. Find something you actually want to get better at and do it!
 
@@ -219,5 +215,5 @@ Don't take this to mean "I don't want to do my homework, so I'll let AI do it." 
 
 Some little, annoying things that I got Claude Code to do frequently:
 
-- By the end of the semester, I stopped typing out the "environments" on this page (e.g., for tips, margin notes, or collapsed text) entirely and just wrote in plain text "margin-note: Whatever I wanted to say." I stopped setting up links manually and just wrote in plain text "(link to the section on this)".
+- By the end of the semester, I stopped typing out the "environments" on this website (e.g., for tips, margin notes, or collapsed text). Instead, I just wrote in plain text "margin-note: Whatever I wanted to say"... Claude Code fixes it. I stopped setting up links manually and just wrote in plain text "(link to the section on this)". Claude figured out the links for me.
 - After proofreading, the page needed to be added to the main project-level configuration file. (This puts the page in the left menu, among other things.) Most pages needed to be added to the schedule as well. This type of repetitive work is a good candidate for a **Claude skill**.
