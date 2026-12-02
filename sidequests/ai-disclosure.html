@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>AI disclosure/reflection – MCEN 1030</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-850152c678627c81208fff15ee6a9e64.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MCEN 1030</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../info/schedule.html"> 
+<span class="menu-text">Schedule</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../info/standards.html"> 
+<span class="menu-text">Standards</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../info/basecamp.html"> 
+<span class="menu-text">Base Camp</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../sidequests/github.html">Side quests (optional)</a></li><li class="breadcrumb-item"><a href="../sidequests/ai-disclosure.html">AI disclosure/reflection</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Start Here</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/schedule.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Schedule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/standards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The Standards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/grading.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How your grade works</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/installing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Getting going in your language</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/practice.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Practice Library</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../info/colab-format.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Submitting Homework</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Phase 0 — Thinking (Weeks 1–2)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/01a-what-engineers-do.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">What do engineers do with computation?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/01b-what-llms-do.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">What does an LLM actually do?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/02a-first-contact.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">First contact with coding</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/02b-reading-code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reading code and conditional statements</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Phase 1 — Vocabulary (Weeks 3–6)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/03-functions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Functions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w03-function-forge.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wind farm design</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/04a-arrays.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Packages and arrays</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/04b-for-loops.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">For loops, and picking things out by index</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w04-design-sweep.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Which design wins?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/05a-simulate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A loop that remembers — simulating a falling ball</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w05-drag-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Adding drag</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/06-data-io-plots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Data in, data out — and honest plots</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w06-plot-clinic.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plot clinic</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w06-plot-gallery.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plot clinic gallery</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Phase 2 — Tools (Weeks 7–10)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/07-pandas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Pandas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w07-triage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dataset triage</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/08-fetch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fetch: APIs and JSON</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w08-acquisition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Data acquisition lab</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/09a-images.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Enhancing Mars</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w09-bubble-tracking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tracking bubbles</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w10-reading-matlab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reading MATLAB</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lessons/10a-matlab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Your second language: MATLAB</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../activities/w10-lights-out.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lights out</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Project (Weeks 11–14)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../project/11-project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The project</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../project/proposal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The proposal (and an example)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../project/report-template.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project report template</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../project/peer-evaluation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Peer evaluation</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Homework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/example-parking-garage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">An example homework submission</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw1-grade-calculator.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 1 · The grade calculator</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw2-solar-tilt.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 2 · Which way should the panel point?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw3-potato-cannon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 3 · The potato cannon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw4-siren.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 4 · The siren</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw5-wind-farm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 5 · Where the wind blows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw6-boulder-warming.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 6 · Is Boulder warming?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../homework/hw7-lights-out.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">HW 7 · Lights out</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Side quests (optional)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sidequests/github.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">GitHub</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sidequests/local-llms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Local LLMs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sidequests/ai-disclosure.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">AI disclosure/reflection</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#brainstorming" id="toc-brainstorming" class="nav-link active" data-scroll-target="#brainstorming">Brainstorming</a></li>
+  <li><a href="#website-development" id="toc-website-development" class="nav-link" data-scroll-target="#website-development">Website development</a>
+  <ul class="collapse">
+  <li><a href="#coding-environments" id="toc-coding-environments" class="nav-link" data-scroll-target="#coding-environments">Coding environments</a></li>
+  <li><a href="#aside-accessibility" id="toc-aside-accessibility" class="nav-link" data-scroll-target="#aside-accessibility">Aside: Accessibility</a></li>
+  </ul></li>
+  <li><a href="#claude.md-files-and-claude-mimicking-my-voice" id="toc-claude.md-files-and-claude-mimicking-my-voice" class="nav-link" data-scroll-target="#claude.md-files-and-claude-mimicking-my-voice"><code>CLAUDE.md</code> files, and Claude mimicking my voice</a>
+  <ul class="collapse">
+  <li><a href="#using-claude-to-analyze-my-writing-style" id="toc-using-claude-to-analyze-my-writing-style" class="nav-link" data-scroll-target="#using-claude-to-analyze-my-writing-style">Using Claude to analyze my writing style</a></li>
+  <li><a href="#in-practice-it-was-not-so-great-at-generating-text-in-my-voice" id="toc-in-practice-it-was-not-so-great-at-generating-text-in-my-voice" class="nav-link" data-scroll-target="#in-practice-it-was-not-so-great-at-generating-text-in-my-voice">In practice, it was not so great at generating text in my voice</a></li>
+  </ul></li>
+  <li><a href="#another-lesson-learned-about-claude.md" id="toc-another-lesson-learned-about-claude.md" class="nav-link" data-scroll-target="#another-lesson-learned-about-claude.md">Another lesson learned about <code>CLAUDE.md</code></a></li>
+  <li><a href="#proofreading" id="toc-proofreading" class="nav-link" data-scroll-target="#proofreading">Proofreading</a></li>
+  <li><a href="#adding-links-etc." id="toc-adding-links-etc." class="nav-link" data-scroll-target="#adding-links-etc.">Adding links, etc.</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../sidequests/github.html">Side quests (optional)</a></li><li class="breadcrumb-item"><a href="../sidequests/ai-disclosure.html">AI disclosure/reflection</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">AI disclosure/reflection</h1>
+<p class="subtitle lead">… and some notes on AI features</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>I am writing this at the end of the semester, partially as a disclosure of my own AI use this term, and partially as a lesson for those interested in how to responsibly integrate AI into their workflows. For me, it is also a reflection on what I’ve learned… and I learned a lot this semester!</p>
+<p>Within this page I talk about:</p>
+<ul>
+<li>The tasks I got AI assistance with this semester: Brainstorming, creation and maintenance of this website, attempting (and failing) to get the AI to write in my voice, and proofreading.</li>
+<li><code>CLAUDE.md</code> files: these give baseline instructions for the entire project, like what programming language to write in, the format of outputs, words to use, words to avoid, what data will look like, …</li>
+<li>Claude skills: if you give the same prompt frequently (e.g.&nbsp;“add this page to the configuration file, remove it from gitignore, and add its link to the schedule”) you can create a <strong>skill</strong> (kind of like a shortcut) instead of rewriting those steps every time.</li>
+<li>There are some tips sprinkled throughout.</li>
+</ul>
+<p>I was not significantly using LLMs until summer 2026 when I wanted Claude’s help to create an interactive course webpage for my summer Heat Transfer class. I’ve had a Claude Pro subscription, the $20/month one, since then. The most important aspect of this has been access to <strong>Claude Code</strong>, an AI agent that is extremely capable at writing code (and reading+editing files to do so… that is the “agent” part). I detail many of the tasks I asked it to do in this document.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>I have the Claude Code extension within VS Code.</p>
+</div></div><p>CU Boulder has a partnership with ChatGPT, but that partnership does NOT include Codex (their answer to Claude Code). This is one reason I don’t like our partnership with OpenAI: we gave them a lot of your tuition money and still don’t have access to their most useful tool.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Agents and loops are probably going to be more important for your day-to-day than chatbots. I wish we could teach you about those things…</p>
+</div>
+</div>
+<section id="brainstorming" class="level2">
+<h2 class="anchored" data-anchor-id="brainstorming">Brainstorming</h2>
+<p>In summer 2026 I started brainstorming for this course. I had taught it twice before, in Fall 2024 and Fall 2025. By 2025, AI use was common, despite being prohibited, and I was worried about being adversarial with students. I also had started using LLMs myself to help with coding and it was amazing — it was abundantly clear that “traditional coding” was in the past.</p>
+<p>I dumped my course notes into a new Claude project (not Claude Code yet) and my first prompt began with</p>
+<blockquote class="blockquote">
+<p>Let’s say I am willing to start completely from scratch and invent an entirely new type of intro to programming course, potentially completely unlike the traditional intro to programming course. What should that look like?</p>
+</blockquote>
+<p>There was more to it, but that was the gist. After a series of messages, Claude recommended many things that were no-gos: oral exams (there are 160 of you), building physical models and testing them (it is a first-year class), a weird assessment scheme based on giving the answer and a confidence level (again, I think that is beyond an intro to computing class). Maybe I am fooling myself but I think it was me pushing back on Claude’s ideas that led me to settle on several of the course structures.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>When it comes to brainstorming, don’t just accept that LLMs have the best ideas. AI does not know all the context you do — the types of people involved and the challenges they face, the atmosphere of your workplace, the willingness of your boss to go over budget/the benefits of going under budget. Use them to help you generate a big collection of options and explore the details, but then make the call yourself.</p>
+<p>LLMs tend to want to make you happy, too — don’t think that a positive response to your prompt guarantees that your idea was brilliant!</p>
+</div>
+</div>
+</section>
+<section id="website-development" class="level2">
+<h2 class="anchored" data-anchor-id="website-development">Website development</h2>
+<p>I also wanted to build an interactive website that (hopefully) students would read and engage with. For this computing class, I wanted students to be able to explore.</p>
+<p>Building a website from scratch is something I am not familiar with, but I had explored online enough to find some teaching-focused examples that I really respected. A lot of them used <a href="https://quarto.org">Quarto</a>, and I decided to do the same.</p>
+<p>Claude Code helped me get the core structure assembled and helped me troubleshoot launching it on GitHub.</p>
+<section id="coding-environments" class="level3">
+<h3 class="anchored" data-anchor-id="coding-environments">Coding environments</h3>
+<p>Probably the biggest attraction: Quarto cooperates with <a href="https://pyodide.org/en/stable/">Pyodide</a>, which allowed me to include runnable code within the course webpage. All it took was to surround Python code with <code>```{pyodide}</code> and <code>```</code> and it turned into an editable code block.</p>
+</section>
+<section id="aside-accessibility" class="level3">
+<h3 class="anchored" data-anchor-id="aside-accessibility">Aside: Accessibility</h3>
+<p>Universities are slowly moving in the direction of increased digital accessibility. By that we mean digital information should be <strong>available to everyone</strong> including those with vision impairments, neurodivergence, or other access needs.</p>
+<p>The standard way instructors disseminate information to students is via the PDF. This file type <em>looks like</em> paper, and prints to paper well… but it is kind of weird that we cling to that as a digital medium. That is one reason to consider alternatives. But further, PDFs are behind HTML (websites) in the realm of accessibility, particularly when math equations are involved. A screen reader may work perfectly on a website, reading headers, subheaders, and complex engineering equations, but will be clumsy/confusing when the same information is included in a PDF.</p>
+<p>This is another reason I wanted to migrate my lessons online: for accessibility. In this computing class, it would have made sense regardless (because of the coding environments), but I am making similar shifts in my other classes as well.</p>
+<!-- ::: {.column-margin}
+Conspiracy theorists will claim that this push is coming from AI companies: if all content can be read by screen-readers, it can be read by AI and used for training. I'd say: if the AI can't figure a topic out from digesting thousands of textbooks, it probably isn't going to figure it out from my notes!
+::: -->
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>For me, the biggest benefit of AI has been that I can be more ambitious with my work. I could have taught the class the same as in previous semesters — a slow lecture format where students sat still and listened. But, with AI, I was able to get this website going.</p>
+<p>In my other courses I’ve made demos, built apps, and come up with fun(?) new projects.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="claude.md-files-and-claude-mimicking-my-voice" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="claude.md-files-and-claude-mimicking-my-voice"><code>CLAUDE.md</code> files, and Claude mimicking my voice</h2>
+<p>I uploaded all my previous course notes to the project and asked Claude to convert these to Markdown format to serve as the baseline for the website. The course notes did not have much narration — they were mostly bare-bones slides with coding examples and arrows because we talked through these notes during class. (Hopefully the students wrote down the things we talked about!)</p>
+<p>I wanted to try something: the webpage would be largely built off these notes, but maybe I could get AI to draft the narration in my “voice”/writing style. I would need to tweak the AI’s writing, for sure, but maybe could reduce the amount of “from scratch” writing I would have to do?</p>
+<section id="using-claude-to-analyze-my-writing-style" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="using-claude-to-analyze-my-writing-style">Using Claude to analyze my writing style</h3>
+<p>I created a separate Claude Project called “Voice” and gave it a few pieces of my engineering writing: two homework solutions from my undergraduate heat transfer course, a reading summarizing how to approach pipe flow problems from my undergraduate fluid mechanics course, and readings on deriving the Navier-Stokes Equations and on separation of variables from my graduate fluid mechanics course… 31 pages of “technical” writing, though not in a traditional technical voice. I asked Claude to produce a <code>CLAUDE.md</code> file based on my writing.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>My homework solutions tend to include detailed narration: “You might recall from homework 2 problem 3 that <span class="math inline">\(h\)</span> for flow through a pipe is pretty big, while <span class="math inline">\(h\)</span> for quiescent air outside the pipe is pretty small. That is: the convection outside the pipe could use some help, and so placing fins there would be a good idea.”</p>
+</div></div><div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A <code>CLAUDE.md</code> file within your Claude Code directory is read along with every prompt. It is like the baseline set of instructions, important enough to remind Claude over and over again. It doesn’t have to be about writing style, it could mention things like the programming language that is going to be used, the target audience for writing (experts in the field, the public, etc.), rules about what not to push to a GitHub repository, color schemes/branding, etc.</p>
+<p>I added the “voice” <code>CLAUDE.md</code> file to my foundational Claude Code directory, meaning it is automatically added to the prompts on all my projects. I also had a <code>CLAUDE.md</code> in the actual project folder, for project-specific instructions. You can have neither of these files, or either, or both.</p>
+<p>Even though my results for this “voice” application were not great, as you’ll read next, including <code>CLAUDE.md</code> files seems like a good idea.</p>
+</div>
+</div>
+<p>The file did an accurate analysis, I think! Some highlights regarding “my voice”, taken from Claude’s analysis:</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>“I” here is Claude writing instructions as if I was writing the instructions. It’s a little unnerving.</p>
+</div></div><ul>
+<li>Write in first-person plural (“we”) for anything explanatory or instructional: “We’ll start by…”, “Now we make an observation…”. This pulls the reader along with me rather than lecturing at them.</li>
+<li>Narrate the process, not just the result. Before each step, say briefly why we’re taking it or what question it answers (“Maybe there’s a way to choose them such that…?”). I teach by motivating moves, not by listing an algorithm.</li>
+<li>It is good to occasionally break the fourth wall to comment on the work itself — flag when something is “just vocabulary,” when a result is surprising, or when we’re about to take a detour.</li>
+<li>Be honest about uncertainty and approximation. Phrases like “I don’t know how to prove it,” “this probably depends on the specific parameters,” “more-or-less,” and “I often get confused on this” are features, not bugs. Hedge on framing and pedagogy, never on the actual math — the technical content stays confident and correct.</li>
+</ul>
+<p>and on construction:</p>
+<ul>
+<li>Use em-dashes and ellipses to create a thinking-out-loud cadence. I genuinely use “…” as a rhetorical pause before a conclusion or punchline — don’t overdo it, but it’s part of my voice.</li>
+<li>Put secondary or tangential technical detail in footnotes so the main line stays readable.</li>
+<li>Avoid over-formatting: heavy bolding, excessive bullet lists where prose would read more naturally.</li>
+</ul>
+<p>I agree with all of these things… it is a really good assessment of how I write.</p>
+</section>
+<section id="in-practice-it-was-not-so-great-at-generating-text-in-my-voice" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="in-practice-it-was-not-so-great-at-generating-text-in-my-voice">In practice, it was not so great at generating text in my voice</h3>
+<p>Unfortunately, any time Claude drafted text for me, it was still littered with “Claudisms”, and in general it did not do a great job following the rules it generated… maybe in isolated examples, but taken as a whole it did not sound like me. A few annoying things that it drafted for me:</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>If you are paying attention, these are everywhere now… I could tell the beer descriptions at a brewery were written by Claude!</p>
+</div></div><ul>
+<li>Punchy, authoritative sentences, e.g.&nbsp;“That’s it. That’s the whole lesson.” or “That’s not X, it’s Y.”</li>
+<li>Comparisons that change the units of measurement (for impact, I guess): “A loud error is five minutes of debugging, a quiet one is a weekend.”</li>
+<li>It over-uses phrases that are rarely said by humans, at least humans I’ve talked to. “That is the lesson, in miniature.” “The load-bearing idea.”</li>
+</ul>
+<p>So… I basically wrote the text from scratch after all. The “voice” <code>CLAUDE.md</code> was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway…</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Writing is one of the best ways to think about a topic: putting together the logic, trying to teach your audience, and doing it in a way that is a reflection of yourself. I’m kind of glad this experiment failed!</p>
+<p>AI-generated text is everywhere these days, and people are noticing. Authentic human writing, even if a bit imperfect, is a sign that the writer actually knows the problem.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="another-lesson-learned-about-claude.md" class="level2">
+<h2 class="anchored" data-anchor-id="another-lesson-learned-about-claude.md">Another lesson learned about <code>CLAUDE.md</code></h2>
+<p>I mentioned I had another project-specific <code>CLAUDE.md</code> file that was instructions based on my vision for the course. A few lines, copy and pasted over:</p>
+<ul>
+<li>The headline goal is to show first-years <strong>what engineers actually do with computation, and why it’s awesome.</strong> Code production is a solved problem, so we teach <strong>code literacy over code fluency</strong>: enough to read, direct, and verify computation, plus the habit that a number isn’t an answer until someone has reasoned about it.</li>
+<li><strong>Math ceiling is algebra.</strong> Plus two extensions: discrete time-stepping (<code>position += velocity*dt</code>) and area-as-a-sum-of-rectangles. No calculus is required — most students have it or are co-enrolled, but the core path can’t assume it. Calculus is optional enrichment only.</li>
+<li><strong>Language is Python.</strong> Chosen because the AI tooling and open data ecosystem are Python-native.</li>
+</ul>
+<p>But there was one line in there that ended up being an annoyance all semester. In the brainstorming project I mentioned a MATLAB workshop where we used the accelerometer built into our phones to estimate our walking speed. Claude added this to the project’s <code>CLAUDE.md</code> as</p>
+<ul>
+<li><strong>Phone experiment</strong> — phyphox, “Acceleration (with g)”, drop the phone (onto a pillow — say this every time). Pendulum-swing is the backup phenomenon.</li>
+</ul>
+<p>Claude was obsessed with dropping your phones. When I was chatting with Claude Code about coding examples, I got so many responses like “students will get more exposure to this in the phone drop experiment”, “we should wait until after the phone drop test, so the processing will be more meaningful”, and “we haven’t done the phone drop yet”. We indeed ended up doing something with our phones, finally, but even after that activity Claude was trying to bring back dropping phones!</p>
+<p>This was despite me repeatedly rejecting the idea in chats. I should have removed that line from <code>CLAUDE.md</code>… it was easy enough to discard, but I had to tell Claude to discard it a dozen times! (My repeated instructions to ditch the idea were not permanent. <code>CLAUDE.md</code> is permanent.)</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><code>CLAUDE.md</code> is being read with every prompt. If a project changes scope, it is worth changing <code>CLAUDE.md</code>. Otherwise you will keep polluting the LLM with outdated instructions.</p>
+</div>
+</div>
+</section>
+<section id="proofreading" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="proofreading">Proofreading</h2>
+<p>Proofreading was probably my biggest application, in terms of how often I used it (at least once per published page).</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>I asked Claude Code to count for me… there are about 76,000 words published on this website (more once this page gets published) and 1900 lines of code.</p>
+</div></div><p>Before AI, I would pore through my writing several times to proofread. I also don’t use traditional word processors — I write almost exclusively in LaTeX and Markdown within VS Code, and these don’t put red and green squiggly lines under spelling and grammar mistakes. So… proofreading took me a while.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<p>Word is terrible with math equations and has user-unfriendly practices like pasting formatting along with text. I also have had too many errors after I clicked save that made me lose my work. LaTeX is so much more fun.</p>
+</div></div><p>Then I got Claude Code. As mentioned above: my motivation was to build an interactive website. But my most common prompt is some variation of “OK, proofread this for me please.” (I am polite to Claude!) It has taken away a lot of the stress of publishing, knowing I have the backstop to catch the little things.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I have heard it said that you should let AI do things you never want to do again. It is a double-edged sword: if you let AI do the thing, you will lose skill at the thing. I am very OK with turning my proofreading duties over to AI. I still read through to get a feel for how it sounds, but I am not so concerned about putting an “a” where an “e” should be.</p>
+<p>Don’t take this to mean “I don’t want to do my homework, so I’ll let AI do it.” If that is your feeling, just change your major! No judgment from me: I want you to be happy. Find something you actually want to get better at and do it!</p>
+</div>
+</div>
+</section>
+<section id="adding-links-etc." class="level2">
+<h2 class="anchored" data-anchor-id="adding-links-etc.">Adding links, etc.</h2>
+<p>Some little, annoying things that I got Claude Code to do frequently:</p>
+<ul>
+<li>By the end of the semester, I stopped typing out the “environments” on this page (e.g., for tips, margin notes, or collapsed text) entirely and just wrote in plain text “margin-note: Whatever I wanted to say.” I stopped setting up links manually and just wrote in plain text “(link to the section on this)”.</li>
+<li>After proofreading, the page needed to be added to the main project-level configuration file. (This puts the page in the left menu, among other things.) Most pages needed to be added to the schedule as well. This type of repetitive work is a good candidate for a <strong>Claude skill</strong>.</li>
+</ul>
+
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Hover (or tap) definitions. In a .qmd, write:
+//   [open-weight]{.define data-def="The definition goes here."}
+// Reuses tippy, which Quarto already loads for footnote popups.
+window.addEventListener("load", function () {
+  if (typeof tippy === "undefined") return;
+  document.querySelectorAll(".define[data-def]").forEach(function (el) {
+    el.setAttribute("tabindex", "0");   // keyboard-focusable
+    tippy(el, {
+      content: el.getAttribute("data-def"),
+      theme: "quarto",
+      maxWidth: 350,
+      placement: "top",
+      trigger: "mouseenter focus click",  // click so it works on an iPad
+    });
+  });
+});
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../sidequests";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jeremy-koch\.github\.io\/MCEN1030\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
