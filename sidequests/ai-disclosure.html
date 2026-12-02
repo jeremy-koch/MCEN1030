@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-850152c678627c81208fff15ee6a9e64.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a6f8998ac7bb45b0cbc3668f42a1d099.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
 <link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -580,8 +580,8 @@ Important
 </div>
 <section id="brainstorming" class="level2">
 <h2 class="anchored" data-anchor-id="brainstorming">Brainstorming</h2>
-<p>In summer 2026 I started brainstorming for this course. I had taught it twice before, in Fall 2024 and Fall 2025. By 2025, AI use was common, despite being prohibited, and I was worried about being adversarial with students. I also had started using LLMs myself to help with coding and it was amazing — it was abundantly clear that “traditional coding” was in the past.</p>
-<p>I dumped my course notes into a new Claude project (not Claude Code yet) and my first prompt began with</p>
+<p>In summer 2026 I started brainstorming for this course. I had taught it twice before, in Fall 2024 and Fall 2025. By 2025, AI use was common, despite my syllabus prohibiting its use. I didn’t want to be adversarial with students. I also had started using LLMs myself to help with coding and it was amazing — it was abundantly clear that “traditional coding” was in the past.</p>
+<p>I dumped my old course notes into a new Claude project (not Claude Code yet) and my first prompt began with</p>
 <blockquote class="blockquote">
 <p>Let’s say I am willing to start completely from scratch and invent an entirely new type of intro to programming course, potentially completely unlike the traditional intro to programming course. What should that look like?</p>
 </blockquote>
@@ -596,15 +596,14 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>When it comes to brainstorming, don’t just accept that LLMs have the best ideas. AI does not know all the context you do — the types of people involved and the challenges they face, the atmosphere of your workplace, the willingness of your boss to go over budget/the benefits of going under budget. Use them to help you generate a big collection of options and explore the details, but then make the call yourself.</p>
-<p>LLMs tend to want to make you happy, too — don’t think that a positive response to your prompt guarantees that your idea was brilliant!</p>
+<p>When it comes to brainstorming, don’t just accept that LLMs have the best ideas. AI does not know all the context you do — the types of people involved and the challenges they face, the atmosphere of your workplace, the willingness of your boss to go over budget/the benefits of going under budget. Use an LLM to help you generate a big collection of options and explore the details, if you want, but then make the call yourself.</p>
+<p>LLMs tend to want to make you happy, too — don’t think that a positive response to your idea guarantees that it was brilliant!</p>
 </div>
 </div>
 </section>
 <section id="website-development" class="level2">
 <h2 class="anchored" data-anchor-id="website-development">Website development</h2>
-<p>I also wanted to build an interactive website that (hopefully) students would read and engage with. For this computing class, I wanted students to be able to explore.</p>
-<p>Building a website from scratch is something I am not familiar with, but I had explored online enough to find some teaching-focused examples that I really respected. A lot of them used <a href="https://quarto.org">Quarto</a>, and I decided to do the same.</p>
+<p>I also wanted to build an interactive website that (hopefully) students would enjoy engaging with. Building a website from scratch is not something I had experience with, but I had explored online enough to find some teaching-focused examples that I really respected. A lot of them used <a href="https://quarto.org">Quarto</a>, and I decided to do the same.</p>
 <p>Claude Code helped me get the core structure assembled and helped me troubleshoot launching it on GitHub.</p>
 <section id="coding-environments" class="level3">
 <h3 class="anchored" data-anchor-id="coding-environments">Coding environments</h3>
@@ -613,8 +612,8 @@ Tip
 <section id="aside-accessibility" class="level3">
 <h3 class="anchored" data-anchor-id="aside-accessibility">Aside: Accessibility</h3>
 <p>Universities are slowly moving in the direction of increased digital accessibility. By that we mean digital information should be <strong>available to everyone</strong> including those with vision impairments, neurodivergence, or other access needs.</p>
-<p>The standard way instructors disseminate information to students is via the PDF. This file type <em>looks like</em> paper, and prints to paper well… but it is kind of weird that we cling to that as a digital medium. That is one reason to consider alternatives. But further, PDFs are behind HTML (websites) in the realm of accessibility, particularly when math equations are involved. A screen reader may work perfectly on a website, reading headers, subheaders, and complex engineering equations, but will be clumsy/confusing when the same information is included in a PDF.</p>
-<p>This is another reason I wanted to migrate my lessons online: for accessibility. In this computing class, it would have made sense regardless (because of the coding environments), but I am making similar shifts in my other classes as well.</p>
+<p>The standard way instructors disseminate information to students is via the PDF. This file type <em>looks like</em> paper, and prints to paper well… but it is kind of weird that we cling to that as the standard digital format. That is one reason to consider alternatives. But further, PDFs are behind HTML (websites) in the realm of accessibility, particularly when math equations are involved. A screen reader may work perfectly on a website, reading headers, subheaders, and complex engineering equations, but will be clumsy/confusing when the same information is included in a PDF.</p>
+<p>This is another reason I wanted to migrate my lessons online: for accessibility. In this computing class, it would have made sense regardless (because of the coding environments), but I am making a similar shift away from PDF and to HTML in my other classes as well.</p>
 <!-- ::: {.column-margin}
 Conspiracy theorists will claim that this push is coming from AI companies: if all content can be read by screen-readers, it can be read by AI and used for training. I'd say: if the AI can't figure a topic out from digesting thousands of textbooks, it probably isn't going to figure it out from my notes!
 ::: -->
@@ -628,19 +627,18 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>For me, the biggest benefit of AI has been that I can be more ambitious with my work. I could have taught the class the same as in previous semesters — a slow lecture format where students sat still and listened. But, with AI, I was able to get this website going.</p>
-<p>In my other courses I’ve made demos, built apps, and come up with fun(?) new projects.</p>
+<p>For me, the biggest benefit of AI has been that I can be more ambitious with my work. I could have taught the class the same as in previous semesters — a slow lecture format where students sat still and listened. But, with AI, I was able to get this website going, with interactive coding environments. In other classes I’ve made online demos, built apps, and come up with fun(?) new projects.</p>
 </div>
 </div>
 </section>
 </section>
 <section id="claude.md-files-and-claude-mimicking-my-voice" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="claude.md-files-and-claude-mimicking-my-voice"><code>CLAUDE.md</code> files, and Claude mimicking my voice</h2>
-<p>I uploaded all my previous course notes to the project and asked Claude to convert these to Markdown format to serve as the baseline for the website. The course notes did not have much narration — they were mostly bare-bones slides with coding examples and arrows because we talked through these notes during class. (Hopefully the students wrote down the things we talked about!)</p>
-<p>I wanted to try something: the webpage would be largely built off these notes, but maybe I could get AI to draft the narration in my “voice”/writing style. I would need to tweak the AI’s writing, for sure, but maybe could reduce the amount of “from scratch” writing I would have to do?</p>
+<p>I uploaded all my previous course notes to the project and asked Claude to convert these to Markdown format to serve as the baseline for the website. The course notes did not have much narration — they were mostly bare-bones slides with coding examples that we talked through during class. (Hopefully the students wrote down the things we talked about!)</p>
+<p>I wanted to try something: the webpage would be largely built off these notes, but maybe I could get AI to draft the narration in my “voice”/writing style. I would need to tweak the AI’s writing, for sure, but maybe AI could reduce the amount of “from scratch” writing I would have to do?</p>
 <section id="using-claude-to-analyze-my-writing-style" class="level3 page-columns page-full">
 <h3 class="anchored" data-anchor-id="using-claude-to-analyze-my-writing-style">Using Claude to analyze my writing style</h3>
-<p>I created a separate Claude Project called “Voice” and gave it a few pieces of my engineering writing: two homework solutions from my undergraduate heat transfer course, a reading summarizing how to approach pipe flow problems from my undergraduate fluid mechanics course, and readings on deriving the Navier-Stokes Equations and on separation of variables from my graduate fluid mechanics course… 31 pages of “technical” writing, though not in a traditional technical voice. I asked Claude to produce a <code>CLAUDE.md</code> file based on my writing.</p>
+<p>I created a separate Claude Project called “Voice” and gave it a few pieces of my engineering writing: two homework solutions from my undergraduate heat transfer course, a reading summarizing how to approach pipe flow problems from my undergraduate fluid mechanics course, and readings on deriving the Navier-Stokes Equations and on separation of variables from my graduate fluid mechanics course… 31 pages of “technical” writing. I asked Claude to produce a <code>CLAUDE.md</code> file based on my writing.</p>
 
 <div class="no-row-height column-margin column-container"><div class="">
 <p>My homework solutions tend to include detailed narration: “You might recall from homework 2 problem 3 that <span class="math inline">\(h\)</span> for flow through a pipe is pretty big, while <span class="math inline">\(h\)</span> for quiescent air outside the pipe is pretty small. That is: the convection outside the pipe could use some help, and so placing fins there would be a good idea.”</p>
@@ -655,14 +653,14 @@ Tip
 </div>
 <div class="callout-body-container callout-body">
 <p>A <code>CLAUDE.md</code> file within your Claude Code directory is read along with every prompt. It is like the baseline set of instructions, important enough to remind Claude over and over again. It doesn’t have to be about writing style, it could mention things like the programming language that is going to be used, the target audience for writing (experts in the field, the public, etc.), rules about what not to push to a GitHub repository, color schemes/branding, etc.</p>
-<p>I added the “voice” <code>CLAUDE.md</code> file to my foundational Claude Code directory, meaning it is automatically added to the prompts on all my projects. I also had a <code>CLAUDE.md</code> in the actual project folder, for project-specific instructions. You can have neither of these files, or either, or both.</p>
+<p>I added the “voice” <code>CLAUDE.md</code> file to my foundational Claude Code directory, meaning it is automatically added to the prompts on all my projects. I also had a <code>CLAUDE.md</code> in the actual project folder, for project-specific instructions. You can have neither of these files, or one of them, or both.</p>
 <p>Even though my results for this “voice” application were not great, as you’ll read next, including <code>CLAUDE.md</code> files seems like a good idea.</p>
 </div>
 </div>
 <p>The file did an accurate analysis, I think! Some highlights regarding “my voice”, taken from Claude’s analysis:</p>
 
 <div class="no-row-height column-margin column-container"><div class="">
-<p>“I” here is Claude writing instructions as if I was writing the instructions. It’s a little unnerving.</p>
+<p>“I” here is Claude writing instructions to itself as if I was writing the instructions. It’s a little unnerving.</p>
 </div></div><ul>
 <li>Write in first-person plural (“we”) for anything explanatory or instructional: “We’ll start by…”, “Now we make an observation…”. This pulls the reader along with me rather than lecturing at them.</li>
 <li>Narrate the process, not just the result. Before each step, say briefly why we’re taking it or what question it answers (“Maybe there’s a way to choose them such that…?”). I teach by motivating moves, not by listing an algorithm.</li>
@@ -679,7 +677,7 @@ Tip
 </section>
 <section id="in-practice-it-was-not-so-great-at-generating-text-in-my-voice" class="level3 page-columns page-full">
 <h3 class="anchored" data-anchor-id="in-practice-it-was-not-so-great-at-generating-text-in-my-voice">In practice, it was not so great at generating text in my voice</h3>
-<p>Unfortunately, any time Claude drafted text for me, it was still littered with “Claudisms”, and in general it did not do a great job following the rules it generated… maybe in isolated examples, but taken as a whole it did not sound like me. A few annoying things that it drafted for me:</p>
+<p>Unfortunately, any time Claude drafted text for me, it was still littered with “Claudisms”, and in general it did not do a great job following the rules it generated… maybe in isolated examples, but taken as a whole it did not sound like me. A few annoying things that it drafted:</p>
 
 <div class="no-row-height column-margin column-container"><div class="">
 <p>If you are paying attention, these are everywhere now… I could tell the beer descriptions at a brewery were written by Claude!</p>
@@ -688,7 +686,7 @@ Tip
 <li>Comparisons that change the units of measurement (for impact, I guess): “A loud error is five minutes of debugging, a quiet one is a weekend.”</li>
 <li>It over-uses phrases that are rarely said by humans, at least humans I’ve talked to. “That is the lesson, in miniature.” “The load-bearing idea.”</li>
 </ul>
-<p>So… I basically wrote the text from scratch after all. The “voice” <code>CLAUDE.md</code> was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway…</p>
+<p>So… I basically wrote the text from scratch after all. The “voice” <code>CLAUDE.md</code> was not that helpful, and might have actually slowed me down. Maybe more iteration with this would have helped, but anyway I believe in this tip:</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -699,15 +697,15 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Writing is one of the best ways to think about a topic: putting together the logic, trying to teach your audience, and doing it in a way that is a reflection of yourself. I’m kind of glad this experiment failed!</p>
-<p>AI-generated text is everywhere these days, and people are noticing. Authentic human writing, even if a bit imperfect, is a sign that the writer actually knows the problem.</p>
+<p>Writing is one of the best ways to think about a topic: putting together the logic, considering how to convince your audience, and doing it in a way that is a reflection of yourself. I’m kind of glad this experiment failed!</p>
+<p>AI-generated text is everywhere these days, and people notice. Authentic human writing, even if a bit imperfect, is a sign that the writer actually knows the problem.</p>
 </div>
 </div>
 </section>
 </section>
 <section id="another-lesson-learned-about-claude.md" class="level2">
 <h2 class="anchored" data-anchor-id="another-lesson-learned-about-claude.md">Another lesson learned about <code>CLAUDE.md</code></h2>
-<p>I mentioned I had another project-specific <code>CLAUDE.md</code> file that was instructions based on my vision for the course. A few lines, copy and pasted over:</p>
+<p>I mentioned above that I had another website-specific <code>CLAUDE.md</code> file that included instructions for my vision for the course. A few lines from that file:</p>
 <ul>
 <li>The headline goal is to show first-years <strong>what engineers actually do with computation, and why it’s awesome.</strong> Code production is a solved problem, so we teach <strong>code literacy over code fluency</strong>: enough to read, direct, and verify computation, plus the habit that a number isn’t an answer until someone has reasoned about it.</li>
 <li><strong>Math ceiling is algebra.</strong> Plus two extensions: discrete time-stepping (<code>position += velocity*dt</code>) and area-as-a-sum-of-rectangles. No calculus is required — most students have it or are co-enrolled, but the core path can’t assume it. Calculus is optional enrichment only.</li>
@@ -717,8 +715,8 @@ Tip
 <ul>
 <li><strong>Phone experiment</strong> — phyphox, “Acceleration (with g)”, drop the phone (onto a pillow — say this every time). Pendulum-swing is the backup phenomenon.</li>
 </ul>
-<p>Claude was obsessed with dropping your phones. When I was chatting with Claude Code about coding examples, I got so many responses like “students will get more exposure to this in the phone drop experiment”, “we should wait until after the phone drop test, so the processing will be more meaningful”, and “we haven’t done the phone drop yet”. We indeed ended up doing something with our phones, finally, but even after that activity Claude was trying to bring back dropping phones!</p>
-<p>This was despite me repeatedly rejecting the idea in chats. I should have removed that line from <code>CLAUDE.md</code>… it was easy enough to discard, but I had to tell Claude to discard it a dozen times! (My repeated instructions to ditch the idea were not permanent. <code>CLAUDE.md</code> is permanent.)</p>
+<p>Claude was obsessed with dropping your phones. When I was chatting with Claude Code about coding examples, I got so many responses like “students will get more exposure to this in the phone drop experiment”, “we should wait until after the phone drop test, so the processing will be more meaningful”, and “we haven’t done the phone drop yet”. We indeed ended up doing something with our phones, finally, but even after that activity Claude was still trying to get us to drop phones!</p>
+<p>This was despite me repeatedly rejecting the idea in chats. I should have removed that line from <code>CLAUDE.md</code>… it was easy enough to discard when it came up in chats, but I had to tell Claude to discard it a dozen times! (My repeated instructions to ditch the idea were not permanent. <code>CLAUDE.md</code> is permanent… at least until you edit it.)</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -729,21 +727,20 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><code>CLAUDE.md</code> is being read with every prompt. If a project changes scope, it is worth changing <code>CLAUDE.md</code>. Otherwise you will keep polluting the LLM with outdated instructions.</p>
+<p><code>CLAUDE.md</code> is read with every prompt. If a project changes scope, it is worth changing <code>CLAUDE.md</code>, otherwise you will keep polluting the LLM with outdated instructions.</p>
 </div>
 </div>
 </section>
 <section id="proofreading" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="proofreading">Proofreading</h2>
-<p>Proofreading was probably my biggest application, in terms of how often I used it (at least once per published page).</p>
+<p>Proofreading was probably my biggest application, in terms of how often I used it (at least once per published page). Before AI, I would pore through my writing several times to proofread. I also don’t use traditional word processors — I write almost exclusively in LaTeX and Markdown within VS Code, and these don’t put red and green squiggly lines under spelling and grammar mistakes. So… proofreading took me a while.</p>
 
 <div class="no-row-height column-margin column-container"><div class="">
 <p>I asked Claude Code to count for me… there are about 76,000 words published on this website (more once this page gets published) and 1900 lines of code.</p>
-</div></div><p>Before AI, I would pore through my writing several times to proofread. I also don’t use traditional word processors — I write almost exclusively in LaTeX and Markdown within VS Code, and these don’t put red and green squiggly lines under spelling and grammar mistakes. So… proofreading took me a while.</p>
-
-<div class="no-row-height column-margin column-container"><div class="">
+</div><div class="">
 <p>Word is terrible with math equations and has user-unfriendly practices like pasting formatting along with text. I also have had too many errors after I clicked save that made me lose my work. LaTeX is so much more fun.</p>
-</div></div><p>Then I got Claude Code. As mentioned above: my motivation was to build an interactive website. But my most common prompt is some variation of “OK, proofread this for me please.” (I am polite to Claude!) It has taken away a lot of the stress of publishing, knowing I have the backstop to catch the little things.</p>
+</div></div>
+<p>Then I got Claude Code. My main reason was to build interactive websites, but very quickly my most common prompt became some variation of “OK, proofread this for me please.” (I am polite to Claude!) It has taken away a lot of the stress of publishing, knowing I have the backstop to catch the little things.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -754,7 +751,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>I have heard it said that you should let AI do things you never want to do again. It is a double-edged sword: if you let AI do the thing, you will lose skill at the thing. I am very OK with turning my proofreading duties over to AI. I still read through to get a feel for how it sounds, but I am not so concerned about putting an “a” where an “e” should be.</p>
+<p>I have heard it said that you should let AI do things you never want to do again. It is a double-edged sword: if you let AI do the thing, you will lose skill at the thing. I am very OK with turning my proofreading duties over to AI. I still read through to get a feel for how it sounds, but I am not so worried about whether it is “separate” or “seperate”. (I’m pretty sure it’s the first one.)</p>
 <p>Don’t take this to mean “I don’t want to do my homework, so I’ll let AI do it.” If that is your feeling, just change your major! No judgment from me: I want you to be happy. Find something you actually want to get better at and do it!</p>
 </div>
 </div>
@@ -763,7 +760,7 @@ Tip
 <h2 class="anchored" data-anchor-id="adding-links-etc.">Adding links, etc.</h2>
 <p>Some little, annoying things that I got Claude Code to do frequently:</p>
 <ul>
-<li>By the end of the semester, I stopped typing out the “environments” on this page (e.g., for tips, margin notes, or collapsed text) entirely and just wrote in plain text “margin-note: Whatever I wanted to say.” I stopped setting up links manually and just wrote in plain text “(link to the section on this)”.</li>
+<li>By the end of the semester, I stopped typing out the “environments” on this website (e.g., for tips, margin notes, or collapsed text). Instead, I just wrote in plain text “margin-note: Whatever I wanted to say”… Claude Code fixes it. I stopped setting up links manually and just wrote in plain text “(link to the section on this)”. Claude figured out the links for me.</li>
 <li>After proofreading, the page needed to be added to the main project-level configuration file. (This puts the page in the left menu, among other things.) Most pages needed to be added to the schedule as well. This type of repetitive work is a good candidate for a <strong>Claude skill</strong>.</li>
 </ul>
 
