@@ -85,6 +85,7 @@ website:
           - project/proposal.qmd
           - project/report-template.qmd
           - project/peer-evaluation.qmd
+          - project/practice.qmd
       #     - lessons/04-logic-edges.qmd
       #     - activities/w04-edge-hunt.qmd
       #     - lessons/05-loops-sweeps.qmd
