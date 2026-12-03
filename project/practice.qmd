@@ -81,10 +81,10 @@ One last note: don't forget, the final exam can only help you. Your grade floor 
 
 1. Spend about 10 minutes as a group identifying possible new requirements for your project — come up with at least one per group member, and try to identify requirements that would affect at least two functions. Assign each group member one requirement for the next part.
 2. Then we'll work silently and individually for about 10 minutes to answer the exam question: Which files and lines change? Write the changed lines. What are the consequences on your output(s)?
-3. Then reconvene your groups, and each group member will lead the discussion on their requirement. Others can contribute, and you can of course ask questions of each other.
+3. Then reconvene your groups, and each group member will lead the discussion on their requirement. Others can contribute ("Wasn't there something in..."), and you can of course ask questions of each other.
 
 ::: {.column-margin}
-Pro-tip: Trying to imagine questions and then answering them is a very productive way to study for any class!
+Pro-tip: Trying to imagine questions you might be asked and then answering them is a very productive way to study for any class!
 :::
 
 
