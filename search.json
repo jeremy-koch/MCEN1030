@@ -3971,18 +3971,6 @@
     ]
   },
   {
-    "objectID": "project/practice.html#what-were-grading",
-    "href": "project/practice.html#what-were-grading",
-    "title": "Practicing for the Defense",
-    "section": "What we’re grading",
-    "text": "What we’re grading\nWhether your reasoning follows from your code. A flaw you can explain is fine: “this check isn’t independent, and here’s why that worries me” is a good answer. A clean result you can’t explain is the problem.",
-    "crumbs": [
-      "Home",
-      "Project (Weeks 11–14)",
-      "Practicing for the Defense"
-    ]
-  },
-  {
     "objectID": "project/practice.html#how-the-exam-is-built",
     "href": "project/practice.html#how-the-exam-is-built",
     "title": "Practicing for the Defense",
@@ -3999,7 +3987,7 @@
     "href": "project/practice.html#worked-example-for-question-1",
     "title": "Practicing for the Defense",
     "section": "Worked example for Question 1",
-    "text": "Worked example for Question 1\nWe’ll use my ballistic capture example. Reminder: the project was about using a “ballistic capture” to get into orbit around the Moon, instead of a “Hohmann transfer”.\n\nThe goal orbit is now 500 km above the Moon instead of 100 km. Which files and lines change? Write the changed lines. What are the consequences on your output(s)?\n\n\nAnswer\nThe 100 km altitude is set in moon.py:\nR_LLO = R_MOON + 100         # goal: circular orbit 100 km above the Moon\nThe change is one line, R_LLO = R_MOON + 500. This ends up affecting:\n\nmoon.py:29 and moon.py:170: the circular speed and the capture burn.\nhohmann.py:30: the Hohmann trajectory now aims 500 km up, so it changes a little.\nballistic.py:37: the “slow enough to capture” filter.\n\nThe ballistic route arrives going about escape speed, and the capture burn slows us down to orbit speed. Farther from the Moon, gravity is weaker, so both of those speeds are smaller… and so is the gap between them. Less braking, so the total Δv goes down.\n\n\nThis physics may be intimidating because you haven’t seen it before. But you have seen your projects — you’ll be fine when I ask you questions about something you know!\n\n\n\n\n\n\nTip\n\n\n\nThis is a good answer because it follows the code: it finds the line, traces who uses it, and predicts the direction with a physical reason. If I understood my code, my answering process would probably be: a few minutes thinking, a few minutes scanning through the code, a few minutes writing out my answer… maybe 10-15 minutes total.\nThe less-good version of this answer is “change the 100 to 500; the Δv changes because the orbit is different.”\nYou don’t want to be learning about your project during the exam. I imagine you could read your code from top to bottom and figure out every spot that would be affected, but that might take 45 minutes… leaving you only 15 to answer the other two questions.\n\n\n\n\n\n\n\n\nImportant\n\n\n\nOne last note: don’t forget, the final exam can only help you. Your grade floor (A-, B-, C-, …) is already set going into the final. If you have a tough time with the exam, it is not a big deal! I hope this makes you less nervous, and your wisdom will shine through!",
+    "text": "Worked example for Question 1\nWe’ll use my ballistic capture example. Reminder: the project was about using a “ballistic capture” to get into orbit around the Moon, instead of a “Hohmann transfer”.\n\nThe goal orbit is now 500 km above the Moon instead of 100 km. Which files and lines change? Write the changed lines. What are the consequences on your output(s)?\n\n\nAnswer\nThe 100 km altitude is set in moon.py:\nR_LLO = R_MOON + 100         # goal: circular orbit 100 km above the Moon\nThe change is one line, R_LLO = R_MOON + 500. This ends up affecting:\n\nmoon.py:29 and moon.py:170: the circular speed and the capture burn.\nhohmann.py:30: the Hohmann trajectory now aims 500 km up, so it changes a little.\nballistic.py:37: the “slow enough to capture” filter.\n\nThe ballistic route arrives going about escape speed, and the capture burn slows us down to orbit speed. Farther from the Moon, gravity is weaker, so both of those speeds are smaller. Less braking, so the total Δv goes down.\n\n\nThis physics may be intimidating because you haven’t seen it before. But you have seen your projects — you’ll be fine when I ask you questions about something you know!\n\n\n\n\n\n\nTip\n\n\n\nThis is a good answer because it follows the code: it finds the line that requires the change, traces the effects forward, and predicts the trend of the new output with an explanation. If I understood my code, my answering process would probably be: a few minutes thinking, a few minutes scanning through the code, a few minutes writing out my answer… maybe 10-15 minutes total.\nThe less-good version of this answer is “change the 100 to 500; the Δv changes because the orbit is different.”\nYou don’t want to be learning about your project during the exam. I imagine you could read your code from top to bottom and figure out every spot that would be affected, but that might take 45 minutes… leaving you only 15 to answer the other two questions.\n\n\n\n\n\n\n\n\nImportant\n\n\n\nOne last note: don’t forget, the final exam can only help you. Your grade floor (A-, B-, C-, …) is already set going into the final. If you have a tough time with the exam, it is not a big deal! I hope this makes you less nervous!",
     "crumbs": [
       "Home",
       "Project (Weeks 11–14)",
@@ -4011,7 +3999,7 @@
     "href": "project/practice.html#exam-practice",
     "title": "Practicing for the Defense",
     "section": "Exam practice",
-    "text": "Exam practice\n\nSpend about 10 minutes as a group identifying new requirements for your project — at least one per group member, and try to identify requirements that would affect at least two functions. Assign each group member one requirement.\nThen we’ll work silently and individually for about 10 minutes to answer the exam question: Which files and lines change? Write the changed lines. What are the consequences on your output(s)?\nThen we’ll reconvene, and each group member will lead the discussion on their requirement.\n\n\n\n\n\nPro-tip: Trying to imagine questions and then answering them is a very productive way to study for any class!",
+    "text": "Exam practice\n\nSpend about 10 minutes as a group identifying possible new requirements for your project — come up with at least one per group member, and try to identify requirements that would affect at least two functions. Assign each group member one requirement for the next part.\nThen we’ll work silently and individually for about 10 minutes to answer the exam question: Which files and lines change? Write the changed lines. What are the consequences on your output(s)?\nThen reconvene your groups, and each group member will lead the discussion on their requirement. Others can contribute (“Wasn’t there something in…”), and you can of course ask questions of each other.\n\n\n\n\n\nPro-tip: Trying to imagine questions you might be asked and then answering them is a very productive way to study for any class!",
     "crumbs": [
       "Home",
       "Project (Weeks 11–14)",
